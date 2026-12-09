@@ -135,6 +135,8 @@ I'm always interested in connecting with people, learning new technologies, coll
 
 💻 **GitHub:** [github.com/Rajw20](https://github.com/Rajw20)
 
+💻 **Linkedin:** [raj-jaiswal](https://www.linkedin.com/in/raj-jaiswal-26734b431)
+
 ---
 
 ### ✨ "Learning every day, building step by step, and turning data into something meaningful."
